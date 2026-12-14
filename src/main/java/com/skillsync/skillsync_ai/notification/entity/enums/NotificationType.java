@@ -1,0 +1,18 @@
+package com.skillsync.skillsync_ai.notification.entity.enums;
+
+public enum NotificationType {
+    PROJECT_PUBLISHED,
+    APPLICATION_RECEIVED,
+    APPLICATION_DECIDED,
+    INVITATION_RECEIVED,
+    INVITATION_RESPONDED,
+    TEAM_MEMBER_ADDED,
+    TEAM_MEMBER_REMOVED,
+    TEAM_ROLE_CHANGED,
+    PROJECT_FULL,
+    PROJECT_REOPENED,
+    RESUME_ANALYZED,
+    ROADMAP_GENERATED,
+    MATCHING_READY,
+    SYSTEM_ALERT
+}
